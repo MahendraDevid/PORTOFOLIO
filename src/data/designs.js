@@ -43,7 +43,7 @@ export const DESIGN_GALLERY = [
     caption:
       "Halaman utama website GasMancing dengan visual design system yang konsisten, navigasi jelas, dan tata letak responsif.",
     isSignature: true,
-    externalUrl: "https://github.com/MahendraDevid",
+    externalUrl: "https://github.com/MahendraDevid/WebsiteGasMancingV2",
     externalLabel: "View Project on GitHub",
   },
   {
@@ -86,7 +86,7 @@ export const DESIGN_GALLERY = [
   // 2. UI/UX - Clash Combo (4 karya)
   {
     id: "clashcombo-1",
-    title: "ClashCombo1",
+    title: "Main Menu",
     category: "UI/UX - Clash Combo",
     role: "UI/UX Game Designer",
     client: "Clash Combo",
@@ -96,12 +96,12 @@ export const DESIGN_GALLERY = [
     caption:
       "Rancangan layar utama dan alur navigasi game Clash Combo yang intuitif hasil kolaborasi bersama tim developer dan ilustrator.",
     isSignature: true,
-    externalUrl: "https://www.figma.com",
-    externalLabel: "Open UI Concept in Figma",
+    externalUrl: "https://bedils.itch.io/clash-combo",
+    externalLabel: "Open UI Concept in Itch IO",
   },
   {
     id: "clashcombo-2",
-    title: "ClashCombo2",
+    title: "Chapter Selection",
     category: "UI/UX - Clash Combo",
     role: "UI/UX Game Designer",
     client: "Clash Combo",
@@ -113,7 +113,7 @@ export const DESIGN_GALLERY = [
   },
   {
     id: "clashcombo-3",
-    title: "ClashCombo3",
+    title: "Arena",
     category: "UI/UX - Clash Combo",
     role: "UI/UX Game Designer",
     client: "Clash Combo",
@@ -125,7 +125,7 @@ export const DESIGN_GALLERY = [
   },
   {
     id: "clashcombo-4",
-    title: "ClashCombo4",
+    title: "Settings",
     category: "UI/UX - Clash Combo",
     role: "UI/UX Game Designer",
     client: "Clash Combo",
@@ -163,26 +163,12 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Instagram Feed", "Event Visual"],
     caption:
       "Desain cover publikasi Focus Group Discussion (FGD) GCED for TVET bersama tim magang GCC Indonesia.",
-    externalUrl: "https://www.instagram.com/gced_isolaedu/",
-    externalLabel: "Verify on @gced_isolaedu",
-  },
-  {
-    id: "gcc-cover-sdg15",
-    title: "Cover SDG15",
-    category: "GCC Indonesia",
-    role: "Graphic Designer & Web Developer Intern",
-    client: "GCC Indonesia",
-    year: "Jan – Jun 2026",
-    image: "/designs/GCC Indonesia - Cover SDG15.png",
-    tools: ["Figma", "Editorial Feed", "Campaign"],
-    caption:
-      "Cover konten edukasi Sustainable Development Goals (SDG 15) untuk kanal media sosial GCC Indonesia.",
-    externalUrl: "https://www.instagram.com/gced_isolaedu/",
+    externalUrl: "https://www.instagram.com/p/DbiV01qkpOa/?hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @gced_isolaedu",
   },
   {
     id: "gcc-sdgs13-slide4",
-    title: "SDGs13 Slide 4",
+    title: "SDG13",
     category: "GCC Indonesia",
     role: "Graphic Designer & Web Developer Intern",
     client: "GCC Indonesia",
@@ -191,7 +177,21 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Carousel Design", "Infographic"],
     caption:
       "Desain slide infografis edukasi SDGs 13 dengan tata letak tipografi yang bersih dan mudah dipindai.",
-    externalUrl: "https://www.instagram.com/gced_isolaedu/",
+    externalUrl: "https://www.instagram.com/p/DWtdWFDkqhv/?img_index=5",
+    externalLabel: "Verify on @gced_isolaedu",
+  },
+  {
+    id: "gcc-cover-hardiknas",
+    title: "Cover Hari Pendidikan Indonesia",
+    category: "GCC Indonesia",
+    role: "Graphic Designer & Web Developer Intern",
+    client: "GCC Indonesia",
+    year: "Jan – Jun 2026",
+    image: "/designs/GCC Indonesia - Cover Hardiknas.png",
+    tools: ["Figma", "Social Media", "Illustration"],
+    caption:
+      "Desain ucapan dan visual peringatan Hari Pendidikan Nasional untuk Instagram resmi GCC Indonesia.",
+    externalUrl: "https://www.instagram.com/p/DX1H4PgklC_/?dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @gced_isolaedu",
   },
   {
@@ -205,7 +205,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Social Media", "Illustration"],
     caption:
       "Desain ucapan dan visual peringatan Hari Raya Nyepi untuk Instagram resmi GCC Indonesia.",
-    externalUrl: "https://www.instagram.com/gced_isolaedu/",
+    externalUrl: "https://www.instagram.com/p/DWGJWW3kge2/?jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @gced_isolaedu",
   },
   {
@@ -219,7 +219,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Social Media", "Graphic Design"],
     caption:
       "Desain cover peringatan Hari Raya Idul Adha yang selaras dengan palet dan karakter visual GCC Indonesia.",
-    externalUrl: "https://www.instagram.com/gced_isolaedu/",
+    externalUrl: "https://www.instagram.com/p/DY0mgLYEuU9/?dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @gced_isolaedu",
   },
 
@@ -264,7 +264,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Canva", "Poster Design"],
     caption:
       "Desain cover publikasi Calon Ketua Angkatan 2026 dengan komposisi visual yang kuat dan komunikatif.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DfGsbGflBxr/?cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
@@ -277,13 +277,13 @@ export const DESIGN_GALLERY = [
     image: "/designs/Ketua Biro Kreatif BEM - Report Invit 2026.png",
     tools: ["Figma", "Editorial Design", "Publication"],
     caption:
-      "Desain publikasi report kegiatan Invitation 2026 yang dikerjakan di bawah arahan Biro Kreatif BEM KEMAKOM.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+      "Desain publikasi report kegiatan Industrial Visit 2026",
+    externalUrl: "https://www.instagram.com/p/Df4fVUSlDN8/?jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
     id: "ketua-desain-3",
-    title: "Desain 3",
+    title: "Desain Diagram Triwulan 3",
     category: "BEM KEMAKOM (Ketua Biro 2026)",
     role: "Head of Creative Bureau (Best Bureau Head)",
     client: "BEM KEMAKOM FPMIPA UPI",
@@ -292,7 +292,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Creative Direction", "Visual Content"],
     caption:
       "Karya konten visual kreatif untuk memperkuat branding BEM KEMAKOM di platform media sosial.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DfJU_NyFBwS/?lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
 
@@ -308,7 +308,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Canva", "Social Feed"],
     caption:
       "Slide desain apresiasi untuk UKK dan komunitas mahasiswa Ilmu Komputer dalam rangkaian publikasi BEM KEMAKOM 2025.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DKlq6vXv0jT/?avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
@@ -322,7 +322,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Canva", "Social Feed"],
     caption:
       "Desain lanjutan seri Apresiasi UKK & Komunitas dengan konsistensi tata letak dan tipografi.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DKlq6vXv0jT/?avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
@@ -337,7 +337,7 @@ export const DESIGN_GALLERY = [
     caption:
       "Cover dokumentasi dan laporan kegiatan Bincang Karir untuk publikasi resmi BEM KEMAKOM 2025.",
     isSignature: true,
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DPXzhN9jxtp/?jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
@@ -351,7 +351,7 @@ export const DESIGN_GALLERY = [
     tools: ["Figma", "Canva", "Publication"],
     caption:
       "Desain cover laporan kegiatan RAM bersama tim kreatif BEM KEMAKOM FPMIPA UPI.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+    externalUrl: "https://www.instagram.com/p/DN-UuBjj-aR/?lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
   {
@@ -364,8 +364,8 @@ export const DESIGN_GALLERY = [
     image: "/designs/Staff Kreatif BEM - Report Invit 2025.png",
     tools: ["Figma", "Canva", "Visual Asset"],
     caption:
-      "Aset visual publikasi laporan Invitation 2025 untuk kanal media sosial organisasi.",
-    externalUrl: "https://www.instagram.com/kemakomupi/",
+      "Aset visual publikasi laporan Industrial Visit 2025 untuk kanal media sosial organisasi.",
+    externalUrl: "https://www.instagram.com/p/DQZGnmgD03B/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
     externalLabel: "Verify on @kemakomupi",
   },
 ];

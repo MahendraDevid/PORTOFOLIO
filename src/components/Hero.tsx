@@ -27,7 +27,7 @@ const FOCUS_PILLS = [
     id: "all",
     label: "All Roles",
     summary:
-      "Mahasiswa Ilmu Komputer UPI (GPA 3.51/4.00) dengan kombinasi pengalaman Software & Backend Development, Data Analysis, Asisten Praktikum SMBD, serta UI/UX & Graphic Design.",
+      "Mahasiswa Ilmu Komputer UPI (GPA 3.58/4.00) dengan kombinasi pengalaman Software & Backend Development, Data Analysis, Asisten Praktikum SMBD, serta UI/UX & Graphic Design.",
     skills: [
       "Python",
       "Django",
@@ -325,7 +325,7 @@ export function Hero() {
                   </p>
                 </div>
                 <span className="rounded-full gradient-accent-btn px-3 py-1 font-mono text-[10px] font-semibold">
-                  GPA 3.51
+                  GPA 3.58
                 </span>
               </div>
             </div>

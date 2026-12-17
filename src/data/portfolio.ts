@@ -42,6 +42,8 @@ export interface ProjectItem {
   tags: string[];
   githubUrl?: string;
   figmaUrl?: string;
+  itchUrl?: string;
+  websiteUrl?: string;
   featuredSize?: "wide" | "standard";
 }
 
@@ -51,9 +53,9 @@ export const PROFILE = {
   availability: "Available for Internship",
   headline:
     "Computer Science Student | Software Development, Data Analysis & UI/UX",
-  bio: "Mahasiswa S1 Ilmu Komputer Universitas Pendidikan Indonesia (UPI) dengan GPA 3.51/4.00. Menggabungkan rekayasa web & backend, analisis data, asistensi praktikum basis data, serta UI/UX dan art direction di BEM KEMAKOM.",
-  email: "mahendradevid30@upi.edu",
-  altEmail: "mahendradevidrpl@gmail.com",
+  bio: "Mahasiswa S1 Ilmu Komputer Universitas Pendidikan Indonesia (UPI) dengan GPA 3.58/4.00. Menggabungkan rekayasa web & backend, analisis data, asistensi praktikum basis data, serta UI/UX dan art direction di BEM KEMAKOM.",
+  email: "mahendradevidrpl@gmail.com",
+  altEmail: "mahendradevid30@upi.edu",
   phone: "0895365981787",
   location: "Bandung, Jawa Barat",
   profileImage: "/profile.JPG",
@@ -62,6 +64,7 @@ export const PROFILE = {
     "https://www.linkedin.com/in/mahendra-devid-putra-anwar-abb059301/",
   instagramKemakom: "https://www.instagram.com/kemakomupi/",
   instagramGcc: "https://www.instagram.com/gced_isolaedu/",
+  instagramMade: "https://www.instagram.com/modemade_/",
   cvUrl: "/cv.pdf",
 };
 
@@ -77,7 +80,7 @@ export const EDUCATION: EducationItem = {
   degree: "Bachelor of Computer Science",
   institution: "Universitas Pendidikan Indonesia (UPI)",
   period: "Sep 2024 – Jun 2028 (Expected)",
-  gpa: "3.51 / 4.00",
+  gpa: "3.58 / 4.00",
   location: "Bandung, Jawa Barat",
   focus:
     "Fokus pada rekayasa perangkat lunak, manajemen basis data, desain UI/UX, dan analisis data.",
@@ -247,7 +250,7 @@ export const PROJECTS: ProjectItem[] = [
       "Berkolaborasi erat dengan game developer dan ilustrator untuk integrasi visual & teknis",
     ],
     tags: ["Figma", "Game UI/UX", "Lo-Fi / Hi-Fi", "Wireframing"],
-    figmaUrl: "https://www.figma.com",
+    itchUrl: "https://bedils.itch.io/clash-combo",
     featuredSize: "wide",
   },
   {
@@ -268,7 +271,7 @@ export const PROJECTS: ProjectItem[] = [
       "Menerjemahkan desain ke antarmuka Vue.js fungsional dan terintegrasi backend API",
     ],
     tags: ["Vue.js", "Figma", "Design System", "REST API"],
-    githubUrl: "https://github.com/MahendraDevid",
+    githubUrl: "https://github.com/MahendraDevid/WebsiteGasMancingV2",
     featuredSize: "standard",
   },
   {
@@ -289,7 +292,7 @@ export const PROJECTS: ProjectItem[] = [
       "Mengelola skema basis data relasional dan alur pemrosesan file server-side",
     ],
     tags: ["Django", "Python", "OpenCV", "SQL"],
-    githubUrl: "https://github.com/MahendraDevid",
+    githubUrl: "https://github.com/MahendraDevid/AplikasiKontak",
     featuredSize: "standard",
   },
   {
@@ -331,7 +334,7 @@ export const PROJECTS: ProjectItem[] = [
       "Merancang materi visual Instagram feeds dan aset kampanye menggunakan Figma",
     ],
     tags: ["Web Dev", "Figma", "Content Ops", "Digital Publishing"],
-    githubUrl: "https://github.com/MahendraDevid",
+    websiteUrl: "https://gcc.upi.edu/",
     featuredSize: "standard",
   },
 ];

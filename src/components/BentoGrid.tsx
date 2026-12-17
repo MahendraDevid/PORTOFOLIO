@@ -113,7 +113,7 @@ export function BentoGrid() {
               <div className="mt-6 grid grid-cols-3 gap-3 border-t border-[var(--border-glass)] pt-4">
                 <div>
                   <p className="font-mono text-xl font-bold text-[var(--text-primary)]">
-                    3.51
+                    3.58
                   </p>
                   <p className="text-xs text-[var(--text-secondary)]">
                     GPA / 4.00
@@ -129,7 +129,7 @@ export function BentoGrid() {
                 </div>
                 <div>
                   <p className="font-mono text-xl font-bold text-[var(--text-primary)]">
-                    24
+                    24+
                   </p>
                   <p className="text-xs text-[var(--text-secondary)]">
                     Design Works

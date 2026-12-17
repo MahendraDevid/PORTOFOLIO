@@ -141,6 +141,16 @@ export function ContactFooter() {
               <Linkedin className="h-4 w-4 text-[#71C9CE]" />
               <span>LinkedIn</span>
             </a>
+            
+            <a
+              href={PROFILE.instagramMade}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-full glass-panel-alt px-4 py-2 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--text-primary)] transition-colors hover:border-[#71C9CE]"
+            >
+              <Instagram className="h-4 w-4 text-[#71C9CE]" />
+              <span>@modemade_</span>
+            </a>
 
             <a
               href={PROFILE.instagramKemakom}
@@ -161,6 +171,7 @@ export function ContactFooter() {
               <Instagram className="h-4 w-4 text-[#71C9CE]" />
               <span>@gced_isolaedu</span>
             </a>
+
           </div>
         </MagneticTiltCard>
       </motion.div>
